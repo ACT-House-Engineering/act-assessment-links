@@ -2,7 +2,7 @@
     "name": "act-assessment-links",
     "type": "module",
     "private": true,
-    "packageManager": "pnpm@8.14.1+sha512.856c4ecd97c5d3f30354ebc373cd32fb37274295c489db2d0f613a1e60f010cadfbb15036d525f3a06dec1897e4219b3c4f6d3be8f2f62fb0a366bee6aaa7533",
+    "packageManager": "pnpm@10.34.10+sha512.d3f54fd81d194586d220d5aeb3989e627aa3cd0ad8a26162bae2a4a6e0a4178d5e99056d8d33f63034b0633da942c7f59f843baba3716a9837a826c9aaa01e4a",
     "scripts": {
         "build": "nuxt build",
         "dev": "nuxt dev",
@@ -13,20 +13,20 @@
         "postinstall": "nuxt prepare"
     },
     "dependencies": {
-        "@nuxt/ui": "^2.16.0",
-        "@vueuse/core": "^10.10.0",
-        "@vueuse/nuxt": "^10.10.0",
-        "nuxt": "^3.11.2",
+        "@nuxt/ui": "^2.22.3",
+        "@vueuse/core": "^10.11.1",
+        "@vueuse/nuxt": "^10.11.1",
+        "nuxt": "^3.21.11",
         "nuxt-icon": "^0.6.10",
-        "qs": "^6.13.0",
-        "std-env": "^3.7.0",
-        "vue": "^3.4.27",
-        "vue-router": "^4.3.2"
+        "qs": "^6.17.2",
+        "std-env": "^3.10.0",
+        "vue": "^3.5.48",
+        "vue-router": "^4.6.5"
     },
     "devDependencies": {
-        "@antfu/eslint-config": "^2.20.0",
-        "eslint": "9.4.0",
-        "typescript": "^5.4.5",
-        "vue-tsc": "^1"
+        "@antfu/eslint-config": "^2.27.3",
+        "eslint": "^9.39.5",
+        "typescript": "^5.9.3",
+        "vue-tsc": "^1.8.27"
     }
 }

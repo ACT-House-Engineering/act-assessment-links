@@ -1,0 +1,8 @@
+# Security fixes the parent packages do not ask for yet. Each override is
+# limited to one parent. Remove it once that parent requires a fixed version.
+overrides:
+    '@mapbox/node-pre-gyp>tar': ^8.0.2
+    '@tailwindcss/typography>postcss-selector-parser': ^6.1.6
+    css-select>css-what: ^8.1.0
+    svgo>css-what: ^8.1.0
+    readdir-glob>minimatch: ^11.0.8
